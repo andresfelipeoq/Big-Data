@@ -2,6 +2,8 @@
 
 # Big Data
 
+https://andresfelipeoq.github.io/Big-Data/
+
 **Sitio web interactivo sobre conceptos, arquitecturas, procesamiento y calidad de datos masivos.**
 
 Docente: Ingeniero de Software Andrés Felipe Osorio Quintero
@@ -63,28 +65,3 @@ Proyecto construido con **HTML5**, **CSS3** y **JavaScript** puro, sin librería
 - **Canvas API:** `getContext("2d")`, `clearRect`, `fillRect` y `requestAnimationFrame`.
 - **Otros:** `setInterval`, `Math.random`, `Math.sin`, `Math.hypot`, `toLocaleString`, `matchMedia` y una función `esc` que escapa caracteres especiales antes de insertar texto.
 
-## Estructura
-
-```text
-big-data/
-├── index.html     Estructura de la página
-├── styles.css     Estilos, variables y diseño responsive
-├── script.js      Datos de los temas y comportamiento
-└── README.md      Documentación
-```
-
-## Editar el contenido
-
-El texto está en el arreglo `DATA` de `script.js`. Cada subtema tiene esta forma:
-
-```js
-L("Nombre del subtema", "Qué es", "Por qué importa hacia el futuro")
-```
-
----
-
-<div align="center">
-
-*Los datos son el nuevo petróleo; la calidad es su refinería.*
-
-</div>
