@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Big Data</title>
+<meta name="description" content="Curso interactivo de Big Data: conceptos, arquitecturas distribuidas, procesamiento batch y stream, y calidad de datos masivos para IA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <p class="kicker">Docente: Ingeniero de Software Andrés Felipe Osorio Quintero</p>
+  <h1>Big Data</h1>
+  <p class="lead">Cuando los datos no caben en un solo computador, hay que pensar distinto. Descubre cómo se almacenan, procesan y depuran datos masivos para alimentar la inteligencia artificial. Cada tema es un botón: ábrelo y explora.</p>
+  <p class="count"><span class="vivo"></span>Registros procesados en esta sesión: <b id="n">0</b></p>
+  <div class="hero-tools">
+    <input id="buscar" type="search" placeholder="Buscar un tema (ej. Spark, stream, duplicados)" aria-label="Buscar tema">
+    <button id="abrirTodo" class="ghost" type="button">Abrir todo</button>
+    <button id="cerrarTodo" class="ghost" type="button">Cerrar todo</button>
+  </div>
+</header>
+<main class="layout">
+  <nav id="menu" class="menu" aria-label="Temas"></nav>
+  <section id="contenido" class="contenido" aria-live="polite"></section>
+</main>
+<footer class="foot">Big Data · Docente: Ingeniero de Software Andrés Felipe Osorio Quintero</footer>
+<script src="script.js"></script>
+</body>
+</html>
